@@ -1,0 +1,519 @@
+[
+  {
+    "id": 1,
+    "title": "Abercrombie",
+    "description": "Knit Polos Have No Business Being This Good",
+    "price": 50.0,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "navy",
+        "url": "assets/images/products/Abercrombie.jpg"
+      }
+    ],
+    "discountPercent": 10,
+    "discountedPrice": 45.0,
+    "category": "shirts",
+    "brand": "Abercrombie & Fitch",
+    "isFavorite": false,
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "title": "Track Pants",
+    "description": "Trending Relaxed Fit Track Pants",
+    "price": 20.0,
+    "images": [
+      {
+        "color": "black",
+        "url": "assets/images/products/Track_Pants_black.jpg"
+      },
+      {
+        "color": "white",
+        "url": "assets/images/products/Track_Pants_white.jpg"
+      },
+      {
+        "color": "grey",
+        "url": "assets/images/products/Track_Pants_grey.jpg"
+      },
+      {
+        "color": "brown",
+        "url": "assets/images/products/Track_Pants_brown.jpg"
+      }
+    ],
+    "discountPercent": 15,
+    "discountedPrice": 17.0,
+    "category": "pants",
+    "brand": "Nike",
+    "isFavorite": false,
+    "sizes": ["S", "M", "L", "XL"],
+    "rating": 4.2
+  },
+  {
+    "id": 3,
+    "title": "Zara  Pant",
+    "description": "High Quality Business Pants with Elastic Waist",
+    "price": 30.0,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "black",
+        "url": "assets/images/products/pant01_black.jpg"
+      },
+      {
+        "color": "white",
+        "url": "assets/images/products/pant01_white.jpg"
+      },
+      {
+        "color": "grey",
+        "url": "assets/images/products/pant01_grey.jpg"
+      },
+      {
+        "color": "beige",
+        "url": "assets/images/products/pant01_beige.jpg"
+      }
+    ],
+    "discountPercent": 20,
+    "discountedPrice": 24.0,
+    "category": "pants",
+    "brand": "Zara",
+    "isFavorite": false,
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "title": "Baggy Jeans",
+    "description": "Loose-fitting denim jeans with relaxed silhouette",
+    "price": 24.0,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "blue",
+        "url": "assets/images/products/baggy_jean_blue.png"
+      },
+      {
+        "color": "black",
+        "url": "assets/images/products/baggy_jean_black.png"
+      },
+      {
+        "color": "light wash",
+        "url": "assets/images/products/baggy_jean_light.png"
+      },
+      {
+        "color": "stone wash",
+        "url": "assets/images/products/baggy_jean_stone.png"
+      }
+    ],
+    "discountPercent": 10,
+    "discountedPrice": 21.6,
+    "category": "pants",
+    "brand": "Levi's",
+    "isFavorite": false,
+    "rating": 4.3
+  },
+  {
+    "id": 5,
+    "title": "jacket mask",
+    "description": "Stylish jacket with a detachable mask",
+    "price": 30.0,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "black",
+        "url": "assets/images/products/jacket_mask_black.png"
+      }      
+    ],
+    "discountPercent": 5,
+    "discountedPrice": 28.5,
+    "category": "jackets",
+    "brand": "Adidas",
+    "isFavorite": false,
+    "rating": 4.6
+  },
+  {
+    "id": 6,
+    "title": "jacket hoodie",
+    "description": "Comfortable and stylish hoodie for all occasions",
+    "price": 20.0,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "grey",
+        "url": "assets/images/products/hoodie_grey.png"
+      },
+      {
+        "color": "black",
+        "url": "assets/images/products/hoodie_black.png"
+      },
+      {
+        "color" : "beige",
+        "url": "assets/images/products/hoodie_Light_beige.png"
+      },
+      {
+        "color" : "solid",
+        "url": "assets/images/products/hoodie_solid.png"
+      }
+    ],
+    "discountPercent": 5,
+    "discountedPrice": 1.0,
+    "category": "jackets",
+    "brand": "Puma",
+    "isFavorite": false,
+    "rating": 4.8
+  },
+  {
+    "id": 7,
+    "title": "Polo old Money",
+    "description": "Classic polo shirt with a modern twist",
+    "price": 15.0,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "blue",
+        "url": "assets/images/products/Polo_shirt_oldmoney_blue.png"
+      },
+      {
+        "color": "green",
+        "url": "assets/images/products/Polo_shirt_oldmoney_green.png"
+      },
+      
+      {
+        "color": "white",
+        "url": "assets/images/products/Polo_shirt_oldmoney_white.png"
+      },
+      {
+        "color": "black",
+        "url": "assets/images/products/Polo_shirt_oldmoney_black.png"
+      },
+      {
+        "color": "brown",
+        "url": "assets/images/products/Polo_shirt_oldmoney_brown.png"
+      }
+    ],
+    "discountPercent": 10,
+    "discountedPrice": 5.5,
+    "category": "shirts",
+    "brand": "H&M",
+    "isFavorite": false,
+    "rating": 4.4
+  },
+  {
+    "id": 8,
+    "title": "Sweat-Shirt",
+    "description": "Manfinity_Men_Letter_Graphic_Raglan_Sleeve_Sweatshirt",
+    "price": 14.0,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "Grey",
+        "url": "assets/images/products/Sweatshirt_grey.png"
+      },
+      {
+        "color": "black",
+        "url": "assets/images/products/Sweatshirt_black.png"
+      }
+    ],
+    "discountPercent": 5,
+    "discountedPrice": 0.0,
+    "category": "shirts",
+    "brand": "Uniqlo",
+    "isFavorite": false,
+    "rating": 4.1
+  },
+  {
+    "id": 9,
+    "title": "black white jacket",
+    "description": "Stylish black and white jacket with a modern design",
+    "price": 35.0,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "black & white",
+        "url": "assets/images/products/black_with_jacket.png"
+      }
+    ],
+    "discountPercent": 10,
+    "discountedPrice": 31.5,  
+    "category": "jackets",
+    "brand": "Adidas",
+    "isFavorite": false,
+    "rating": 4.5
+  },
+  {
+    "id": 10,
+    "title": "Boxy T-Shirt",
+    "description": "Oversized boxy fit t-shirt with a relaxed silhouette",
+    "price": 18.0,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "black & cream",
+        "url": "assets/images/products/Boxy_t-shirt_cream_&_black.png"
+      },
+      {
+        "color": "Navy & cream",
+        "url": "assets/images/products/Boxy_t-shirt_navy_&_cream.png"
+      }
+    ],
+    "discountPercent": 15,
+    "discountedPrice": 15.3,
+    "category": "shirts",
+    "brand": "Zara",
+    "isFavorite": false,
+    "rating": 4.6
+  },
+  {
+    "id": 11,
+    "title": "Grunge y2k ",
+    "description": "Trendy graphic t-shirt with a bold design",
+    "price": 22.0,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "black",
+        "url": "assets/images/products/grunge__y2k_black.png"
+      },
+      {
+        "color": "white",
+        "url": "assets/images/products/grunge__y2k_white.png"
+      }
+    ],
+    "discountPercent": 10,
+    "discountedPrice": 19.8,
+    "category": "shirts",
+    "brand": "H&M",
+    "isFavorite": false,
+    "rating": 4.4
+  },
+  {
+    "id" : 12,
+    "title" : "Reflective Striped",
+    "description" : "Reflective striped jacket for enhanced visibility",
+    "price": 40.0,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "black",
+        "url": "assets/images/products/Reflective_Striped_Jacket_black.png"
+      },
+      {
+        "color": "Blue",
+        "url": "assets/images/products/Reflective_Striped_Jacket_blue.png"
+      }
+    ],
+    "discountPercent": 20,
+    "discountedPrice": 32.0,
+    "category": "jackets",
+    "brand": "Nike",
+    "isFavorite": false,
+    "rating": 4.7
+  },
+  {
+     "id" : 13,
+     "title" : "Black Jecket",
+     "description" : "Classic black jacket with a timeless design",
+      "price": 45.0,
+      "sizes": ["S", "M", "L", "XL"],
+      "images": [
+        {
+          "color": "black",
+          "url": "assets/images/products/black_jacket.png"
+        }
+      ],
+      "discountPercent": 15,
+      "discountedPrice": 38.25,
+      "category": "jackets",
+      "brand": "Adidas",
+      "isFavorite": false,
+      "rating": 4.5
+  },
+  {
+    "id" : 14,
+    "title" : "Jordan ",
+    "description" : "Classic Jordan sneakers with a retro design",
+    "price": 120.0,
+    "sizes": ["7", "8", "9", "10", "11", "12"],
+    "images": [
+      {
+        "color": "Green",
+        "url": "assets/images/products/Jordan_green.png"
+      },
+      {
+        "color": "black & red",
+        "url": "assets/images/products/Jordan_red.png"
+      },
+      {
+        "color" : "Red & white",
+        "url": "assets/images/products/jordan_red_white.png"
+      },
+      {
+        "color": "Brown",
+        "url": "assets/images/products/jorden_brown.png"
+      },
+      {
+        "color":"Purple",
+        "url": "assets/images/products/jordan_purple.png"
+      }
+    ],
+    "discountPercent": 10,
+    "discountedPrice": 108.0,
+    "category": "shoes",
+    "brand": "Nike",
+    "isFavorite": false,
+    "rating": 4.8
+  },
+  {
+    "id" : 15,
+    "title": "Sweater Pass long",
+    "description": "Cozy sweater with a relaxed fit and long sleeves",
+    "price": 35.0,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "cream",
+        "url": "assets/images/products/sweater_passlong_white.jpg"
+      },
+      {
+        "color": "black",
+        "url": "assets/images/products/sweater_passlong_black.jpg"
+      }
+    ],
+    "discountPercent": 15,
+    "discountedPrice": 29.75, 
+    "category": "shirts",
+    "brand": "H&M",
+    "isFavorite": false,
+    "rating": 4.6
+  },
+  {
+    "id" : 16,
+    "title" : "Vest shirt",
+    "description" : "Stylish vest shirt with a modern design",
+    "price": 28.0,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "black",
+        "url": "assets/images/products/vest_black.jpg"
+      },
+      {
+        "color": "white",
+        "url": "assets/images/products/vest_white.jpg"
+      },
+      {
+        "color": "grey",
+        "url": "assets/images/products/vest_gray.jpg"
+      },
+      {
+        "color": "brown",
+        "url": "assets/images/products/vest_brown.jpg"
+      }
+    ],
+    "discountPercent": 10,
+    "discountedPrice": 25.2,
+    "category": "shirts",
+    "brand": "Zara",
+    "isFavorite": false,
+    "rating": 4.3
+    
+  },
+  {
+    "id": 17,
+    "title" : "Old Money shirt",
+    "description" : "Vintage-inspired shirt with a classic design",
+    "price": 22.0,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "brown",
+        "url": "assets/images/products/Old_Money_shirt_brown.jpg"
+      },
+      {
+        "color": "Dark brown",
+        "url": "assets/images/products/Old_Money_shirt_dark_brown.jpg"
+      },
+      {
+        "color": "white",
+        "url": "assets/images/products/Old_Money_shirt_white.jpg"
+      }
+    ],
+    "discountPercent": 5,
+    "discountedPrice": 20.9,
+    "category": "shirts",
+    "brand": "H&M",
+    "isFavorite": false,
+    "rating": 4.5
+  },
+  {
+    "id" : 18,
+    "title" : "Gray Pant",
+    "description" : "Comfortable gray pants with a relaxed fit",
+    "price": 25.0,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "gray",
+        "url": "assets/images/products/Gray_pant2.jpg"
+      }
+    ],
+    "discountPercent": 10,
+    "discountedPrice": 22.5,
+
+    "category": "pants",
+    "brand": "Zara",
+    "isFavorite": false,
+    "rating": 4.4
+
+  },
+  {
+    "id":19,
+    "title":"Sneakers, Adidas",
+    "description":"Comfortable and stylish sneakers for everyday wear",
+    "price": 60.0,
+    "sizes": ["7", "8", "9", "10", "11", "12"],
+    "images": [
+      {
+        "color": "white",
+        "url": "assets/images/products/Sneakers_adidas_Samba_White02.jpg"
+      },
+      {
+        "color" : "White",
+        "url": "assets/images/products/Sneakers_adidas_Samba_White01.jpg"
+
+      },
+      {
+        "color": "black",
+        "url": "assets/images/products/Sneakers_adidas_Samba_black.jpg"
+      }
+    ],
+    "discountPercent": 15,
+    "discountedPrice": 51.0,
+    "category": "shoes",
+    "brand": "Adidas",
+    "isFavorite": false,
+    "rating": 4.7
+  },
+  {
+    "id" : 20,
+    "title" : "Sweater Boplhnd",
+    "description" : "Cozy sweater with a relaxed fit and long sleeves",
+    "price": 32.0,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "cream",
+        "url": "assets/images/products/sweater_white_boplhnd.jpg"
+      },
+      {
+        "color": "black",
+        "url": "assets/images/products/sweater_black_boplhnd.jpg"
+      }
+    ],
+    "discountPercent": 10,
+    "discountedPrice": 28.8,
+    "category": "shirts",
+    "brand": "Boplhnd",
+    "isFavorite": false,
+    "rating": 4.5
+  }
+]

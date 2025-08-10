@@ -1,0 +1,66 @@
+[
+  {
+    "_metadata": {
+      "fileOwner": "Acme E-Commerce Inc.",
+      "productManagers": [
+        {
+          "id": "mgr_001",
+          "name": "Jane Smith",
+          "role": "Senior Product Manager",
+          "image": "assets/manager/zara.jpg",
+          "email": "jane.smith@acme.com",
+          "phone": "+12345678901",
+          "bio": "10+ years experience in fashion e-commerce"
+        },
+        {
+          "id": "mgr_002",
+          "name": "John Doe",
+          "role": "Inventory Manager",
+          "image": "assets/manager/manager1.jpg",
+          "email": "john.doe@acme.com",
+          "phone": "+12345678902",
+          "bio": "Specializes in supply chain optimization"
+        },
+        {
+          "id": "mgr_003",
+          "name": "Maria Garcia",
+          "role": "Customer Relations",
+          "image": "assets/manager/manager2.jpg",
+          "email": "maria.garcia@acme.com",
+          "phone": "+12345678903",
+          "bio": "Handles all customer inquiries"
+        }
+      ],
+      "lastUpdated": "2023-11-20T09:15:00Z",
+      "version": "2.1.0"
+    }
+  },
+  {
+    "id": 1,
+    "title": "Abercrombie Polo",
+    "description": "Premium quality polo shirt",
+    "price": 49.99,
+    "managerId": "mgr_001",
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      {
+        "color": "navy",
+        "url": "assets/images/products/abercrombie_polo_navy.png"
+      },
+      {
+        "color": "white",
+        "url": "assets/images/products/abercrombie_polo_white.png"
+      },
+      {
+        "color": "black",
+        "url": "assets/images/products/abercrombie_polo_black.png"
+      }
+    ],
+    "discountPercent": 15,
+    "discountedPrice": 42.49,
+    "category": "shirts",
+    "brand": "Abercrombie",
+    "isFavorite": false,
+    "rating": 4.5
+    }
+]
